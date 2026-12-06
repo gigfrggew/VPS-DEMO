@@ -6,7 +6,7 @@ function App() {
   const [message,setMessage]=useState("0")
 
   useEffect(()=>{
-    fetch("http://localhost:4000/api/message")
+    fetch("http://http://189.72.188.202:4000/api/message")
     .then((res)=>res.json())
     .then((data)=>setMessage(data.message))
   },[])
